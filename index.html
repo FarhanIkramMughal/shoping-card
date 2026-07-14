@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Card</title>
+  </head>
+  <body>
+    <div class="card"></div>
+    <span class="discount" id="discountBadge">50% OFF</span>
+    <img
+      src="https://static.vecteezy.com/system/resources/thumbnails/079/976/535/small/shop-online-concept-with-easy-and-secure-shopping-text-and-payment-icons-vector.jpg"
+      alt="Product Image"
+    />
+    <div class="content">
+      <h2>Skexhers</h2>
+
+      <p class="price">
+        <span class="old-price">Rs 6000</span>
+        <span class="new-price" id="newPrice">Rs 3000</span>
+      </p>
+      <select id="offer" onchange="changeoffer()">
+        <option value="50">50% OFF</option>
+      </select>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
